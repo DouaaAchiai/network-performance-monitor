@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-03-02T13:39:01.893371",
+  "results": [
+    {
+      "host": "8.8.8.8",
+      "sent": 10,
+      "received": 10,
+      "loss_percent": 0.0,
+      "rtts_ms": [
+        249.0,
+        13.0,
+        10.0,
+        12.0,
+        13.0,
+        13.0,
+        14.0,
+        13.0,
+        13.0,
+        13.0
+      ],
+      "raw_returncode": 0,
+      "rtt_min_ms": 10.0,
+      "rtt_avg_ms": 36.3,
+      "rtt_max_ms": 249.0,
+      "jitter_ms": 70.91
+    },
+    {
+      "host": "1.1.1.1",
+      "sent": 10,
+      "received": 10,
+      "loss_percent": 0.0,
+      "rtts_ms": [
+        8.0,
+        15.0,
+        13.0,
+        12.0,
+        17.0,
+        13.0,
+        9.0,
+        8.0,
+        10.0,
+        8.0
+      ],
+      "raw_returncode": 0,
+      "rtt_min_ms": 8.0,
+      "rtt_avg_ms": 11.3,
+      "rtt_max_ms": 17.0,
+      "jitter_ms": 3.03
+    },
+    {
+      "host": "google.com",
+      "sent": 10,
+      "received": 10,
+      "loss_percent": 0.0,
+      "rtts_ms": [
+        8.0,
+        18.0,
+        9.0,
+        9.0,
+        8.0,
+        12.0,
+        8.0,
+        9.0,
+        9.0,
+        8.0
+      ],
+      "raw_returncode": 0,
+      "rtt_min_ms": 8.0,
+      "rtt_avg_ms": 9.8,
+      "rtt_max_ms": 18.0,
+      "jitter_ms": 2.96
+    }
+  ]
+}

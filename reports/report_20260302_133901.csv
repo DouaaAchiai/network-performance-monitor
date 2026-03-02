@@ -1,0 +1,4 @@
+Host,Sent,Received,Loss(%),MinRTT(ms),AvgRTT(ms),MaxRTT(ms),Jitter(ms)
+8.8.8.8,10,10,0.0,10.0,36.3,249.0,70.91
+1.1.1.1,10,10,0.0,8.0,11.3,17.0,3.03
+google.com,10,10,0.0,8.0,9.8,18.0,2.96
